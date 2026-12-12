@@ -1,8 +1,17 @@
 body{
     text-align: center;
     font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: floralwhite;
+    background-image: url('img/blotstorm.webp');
+    background-repeat: no-repeat;
+    background-size: cover;
 }
 
 div{
     margin-bottom: 20px;
+}
+
+.Photos{
+    width: 50%;
+    height: 50%;
 }
